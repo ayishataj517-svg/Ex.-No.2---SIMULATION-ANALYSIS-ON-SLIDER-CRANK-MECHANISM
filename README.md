@@ -1,4 +1,3 @@
-<img width="982" height="362" alt="image" src="https://github.com/user-attachments/assets/d0b2f92f-cebb-4051-a4ae-a2e61454d398" /><img width="982" height="362" alt="image" src="https://github.com/user-attachments/assets/3fe7242e-bea1-4f4e-84d7-6e42aede9289" /># Ex. No.  - SIMULATION ANALYSIS ON SLIDER CRANK MECHANISM
 
 ## DATE: 1/12/2026
 
